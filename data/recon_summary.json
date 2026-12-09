@@ -1,0 +1,46 @@
+{
+  "total_txns": 80000,
+  "total_gross_volume_usd": 11323748.96,
+  "reconciled_txns": 77670,
+  "total_break_txns": 2330,
+  "total_dollar_exposure_usd": 61807.48,
+  "sla_breach_count": 1100,
+  "polars_runtime_ms": 224.7,
+  "breakdown": [
+    {
+      "recon_status": "MISSING_SETTLEMENT",
+      "txn_count": 361,
+      "gross_volume_usd": 53794.95,
+      "dollar_exposure_usd": 53794.95,
+      "pct_of_txns": 0.451
+    },
+    {
+      "recon_status": "AMOUNT_MISMATCH",
+      "txn_count": 247,
+      "gross_volume_usd": 38838.38,
+      "dollar_exposure_usd": 6131.56,
+      "pct_of_txns": 0.309
+    },
+    {
+      "recon_status": "FEE_OVERCHARGE",
+      "txn_count": 622,
+      "gross_volume_usd": 83212.42,
+      "dollar_exposure_usd": 1880.97,
+      "pct_of_txns": 0.778
+    },
+    {
+      "recon_status": "SLA_DELAY_BREACH",
+      "txn_count": 1100,
+      "gross_volume_usd": 152873.96,
+      "dollar_exposure_usd": 0.0,
+      "pct_of_txns": 1.375
+    },
+    {
+      "recon_status": "RECONCILED",
+      "txn_count": 77670,
+      "gross_volume_usd": 10995029.25,
+      "dollar_exposure_usd": 0.0,
+      "pct_of_txns": 97.088
+    }
+  ]
+}

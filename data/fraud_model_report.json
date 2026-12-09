@@ -1,0 +1,44 @@
+{
+  "train_rows": 66710,
+  "test_rows": 13290,
+  "test_fraud_count": 320,
+  "pr_auc": 0.24,
+  "roc_auc": 0.9038,
+  "optimal_threshold": 0.42,
+  "precision_pct": 9.68,
+  "recall_pct": 85.0,
+  "false_positive_rate_pct": 19.561,
+  "true_positives": 272,
+  "false_positives": 2537,
+  "false_negatives": 48,
+  "dollars_protected_usd": 110668.11,
+  "dollars_missed_usd": 18068.98,
+  "net_financial_savings_usd": 87024.11,
+  "top_shap_features": [
+    {
+      "feature_name": "amount_usd",
+      "feature_label": "High transaction amount",
+      "mean_abs_shap": 1.6584
+    },
+    {
+      "feature_name": "cat_code",
+      "feature_label": "Merchant category profile",
+      "mean_abs_shap": 0.4123
+    },
+    {
+      "feature_name": "is_cnp",
+      "feature_label": "Card-Not-Present (online)",
+      "mean_abs_shap": 0.3672
+    },
+    {
+      "feature_name": "card_txn_count_24h",
+      "feature_label": "High 24h card velocity",
+      "mean_abs_shap": 0.3307
+    },
+    {
+      "feature_name": "is_foreign_ip",
+      "feature_label": "Foreign IP country mismatch",
+      "mean_abs_shap": 0.2747
+    }
+  ]
+}

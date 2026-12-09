@@ -1,0 +1,100 @@
+{
+  "baseline_rows": 66710,
+  "current_rows": 13290,
+  "drift_cutoff_date": "2026-03-16",
+  "drifted_features_count": 1,
+  "quality_checks": [
+    {
+      "check_name": "Unique Transaction IDs",
+      "metric_value": "0 duplicates",
+      "threshold": "0 duplicates",
+      "status": "PASS"
+    },
+    {
+      "check_name": "Strictly Positive Amounts",
+      "metric_value": "0 invalid rows",
+      "threshold": "0 invalid rows",
+      "status": "PASS"
+    },
+    {
+      "check_name": "3-Way Auto-Reconciliation Rate",
+      "metric_value": "97.09%",
+      "threshold": ">= 98.0%",
+      "status": "WARN"
+    },
+    {
+      "check_name": "T+2 Settlement SLA Breach Rate",
+      "metric_value": "1.38%",
+      "threshold": "<= 1.0%",
+      "status": "WARN"
+    }
+  ],
+  "drift_metrics": [
+    {
+      "feature_name": "is_foreign_ip",
+      "feature_type": "BINARY_RATE",
+      "baseline_mean": 3.87,
+      "current_mean": 14.39,
+      "pct_change": 271.61,
+      "psi_score": 0.1503,
+      "ks_statistic": NaN,
+      "ks_p_value": NaN,
+      "drift_status": "MODERATE_DRIFT"
+    },
+    {
+      "feature_name": "amount_usd",
+      "feature_type": "NUMERIC",
+      "baseline_mean": 136.294,
+      "current_mean": 167.915,
+      "pct_change": 23.2,
+      "psi_score": 0.056,
+      "ks_statistic": 0.1027,
+      "ks_p_value": 0.0,
+      "drift_status": "STABLE"
+    },
+    {
+      "feature_name": "entry_mode",
+      "feature_type": "CATEGORICAL",
+      "baseline_mean": NaN,
+      "current_mean": NaN,
+      "pct_change": NaN,
+      "psi_score": 0.0003,
+      "ks_statistic": NaN,
+      "ks_p_value": NaN,
+      "drift_status": "STABLE"
+    },
+    {
+      "feature_name": "merchant_category",
+      "feature_type": "CATEGORICAL",
+      "baseline_mean": NaN,
+      "current_mean": NaN,
+      "pct_change": NaN,
+      "psi_score": 0.0002,
+      "ks_statistic": NaN,
+      "ks_p_value": NaN,
+      "drift_status": "STABLE"
+    },
+    {
+      "feature_name": "device_is_new",
+      "feature_type": "BINARY_RATE",
+      "baseline_mean": 7.89,
+      "current_mean": 8.18,
+      "pct_change": 3.67,
+      "psi_score": 0.0001,
+      "ks_statistic": NaN,
+      "ks_p_value": NaN,
+      "drift_status": "STABLE"
+    },
+    {
+      "feature_name": "settlement_lag_days",
+      "feature_type": "NUMERIC",
+      "baseline_mean": 1.283,
+      "current_mean": 1.28,
+      "pct_change": -0.22,
+      "psi_score": 0.0,
+      "ks_statistic": 0.0015,
+      "ks_p_value": 1.0,
+      "drift_status": "STABLE"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+**/secrets.toml
+.env
+data/raw/*.csv
+data/*.duckdb.wal
+__pycache__/
+*.pyc
+.venv/

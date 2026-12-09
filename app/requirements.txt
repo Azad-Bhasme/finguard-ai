@@ -1,0 +1,11 @@
+streamlit
+plotly
+duckdb
+polars
+pandas
+numpy
+pyarrow
+scipy
+scikit-learn
+lightgbm
+requests
