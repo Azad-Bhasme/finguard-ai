@@ -12,6 +12,8 @@
 - **FinCrime AI Agent (Policy RAG + Live Audit SQL):** Retrieves payment network & compliance SOPs (`MC-4837-CNP`, `TREASURY-SLA-T2`, `FEE-AUDIT-240`, `MRM-SR11-7-DRIFT`) and queries live DuckDB tables to draft structured fraud dispute and compliance audit memos.
 - **Interactive 4-Tab Dashboard:** Built with **Streamlit & Plotly** featuring high-contrast executive visualizations and real-time break/transaction inspection.
 
+🔺Live App🔻: [https://finguard-aiq.streamlit.app/](https://finguard-aiq.streamlit.app/)
+
 ---
 
 ## 🏗️ Architecture
